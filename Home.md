@@ -1,1 +1,2 @@
-Welcome to the FlashBox wiki!
+FlashBox (keep track of your favorite shows)
+FlashBox provides: seemless track of tv series, push notifications for new episodes and seasons, preference based recomandations, suggestions to where you can get episodes from, and more.
